@@ -1,0 +1,236 @@
+body {
+    background-color: #F3F6FA;
+    font-family: Arial, sans-serif;
+    color: #374151;
+    margin: 0;
+    padding: 20px;
+}
+
+/*****************************************/
+
+header {
+    background-color: #1E4F7A;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 72%;
+    margin: auto;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header p {
+    color: #C6DDF2;
+}
+
+
+nav {
+    width: 100%;
+    text-align: center;
+    margin: 25px auto 15px;
+    overflow: hidden;
+}
+
+nav a {
+    display: inline-block;
+    background-color: #315F8B;
+    color: white;
+    text-decoration: none;
+    padding: 10px 12px;
+    margin: 0 2px;
+    border-radius: 25px;
+    border: 1px solid #547BA1;
+    font-size: 13px;
+}
+
+.section {
+    width: 72%;
+    background-color: white;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+h2 {
+    color: #1E4F7A;
+    font-size: 22px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #DCE6EF;
+    margin-bottom: 25px;
+}
+
+/*****************************************/
+
+.about-content {
+    overflow: hidden;
+    padding: 10px;
+}
+
+.profile-img {
+    float: left;
+    width: 110px;
+    height: 110px;
+    margin-right: 25px;
+    background-color: #B8D6DF;
+    color: #1E4F7A;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.about-txt {
+    float: left;
+    width: 70%;
+}
+
+.about-txt p {
+    font-size: 14px;
+}
+
+.about-txt strong {
+    color: #17699E;
+}
+
+.btn {
+    float: left;
+    background-color: #1672B2;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+/*****************************************/
+
+.skills-container {
+    width: 100%;
+    overflow: hidden;
+    padding: 10px 5px;
+}
+
+.skill-card {
+    float: left;
+    width: 20%;
+    height: 110px;
+    margin-right: 1%;
+    padding: 15px;
+    background-color: #F8FAFC;
+    border: 1px solid #E1EAF2;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.skill-card h3 {
+    color: #17699E;
+    font-size: 14px;
+}
+
+.skill-card p {
+    font-size: 13px;
+}
+
+/*****************************************/
+
+.exp-cards {
+    background-color: #F8FAFC;
+    border: 1px solid #E1EAF2;
+    border-left: 4px solid #1672B2;
+    border-radius: 10px;
+    padding: 18px;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.experience-img {
+    float: left;
+    width: 55px;
+    height: 55px;
+    border: 1px solid #D5E2EF;
+    border-radius: 10px;
+    padding: 5px;
+    margin-right: 18px;
+    
+}
+
+.experience-info {
+    float: left;
+}
+
+.experience-info h3 {
+    font-size: 14px;
+    color: #263445;
+    margin-top: 3px;
+}
+
+.experience-info h4 {
+    font-size: 13px;
+    color: #1672B2;
+}
+
+.experience-info p {
+    font-size: 12px;
+}
+
+.experience-desc {
+    clear: both;
+    font-size: 13px;
+    padding-top: 12px;
+}
+
+/*****************************************/
+
+.contact-sec{
+    background-color: #1E4F7A;
+    color: white;
+}
+
+.contact-sec h2 {
+    color: white;
+}
+
+.contact-sec p {
+    font-size: 13px;
+}
+
+.contact-l {
+    overflow: hidden;
+}
+
+.contact-l a {
+    float: left;
+    background-color: #315F8B;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 7px;
+    margin: 5px 3px;
+    font-size: 13px;
+}
+
+/*****************************************/
+
+footer {
+    background-color: #091C35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 73%;
+    margin: auto;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+footer strong {
+    color: #65B6EA;
+}
